@@ -1,0 +1,19 @@
+# Utilities
+numpy
+pandas
+
+# Face recognization
+scikit-learn
+dlib-bin
+
+git+https://github.com/ageitgey/face_recognition_models
+setuptools<70.0.0
+
+# Database
+supabase 
+bcrypt #converts the password into hashcode
+
+segno # give url and genertes images
+pillow # image preprocessing
+
+streamlit
