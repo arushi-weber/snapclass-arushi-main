@@ -20,7 +20,7 @@ def footer_dashboard():
         <div style="
             margin-top:2rem;
             text-align:center;
-            color:black;
+            color:#5F6485;
             font-size:14px;
             font-weight:500;
         ">

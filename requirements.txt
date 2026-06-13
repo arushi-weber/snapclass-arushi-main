@@ -17,3 +17,6 @@ segno # give url and genertes images
 pillow # image preprocessing
 
 streamlit
+
+librosa
+resemblyzer
