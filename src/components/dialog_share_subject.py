@@ -10,7 +10,7 @@ def share_subject_dialog(subject_name, subject_code):
 
     # Application URL
     app_domain = st.secrets.get(
-        "APP_URL", "https://snapclass-main.streamlit.app"
+        "APP_URL", "https://snapclass-arushi-main.streamlit.app"
     ).rstrip("/")
 
     # Generate subject joining link
