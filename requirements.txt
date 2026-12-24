@@ -1,3 +1,4 @@
+streamlit
 # Utilities
 numpy
 pandas
@@ -16,7 +17,9 @@ bcrypt #converts the password into hashcode
 segno # give url and genertes images
 pillow # image preprocessing
 
-streamlit
+
 
 librosa
 resemblyzer
+
+segno[pil]

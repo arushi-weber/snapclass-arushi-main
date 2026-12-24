@@ -188,9 +188,12 @@ def predict_attendance(class_image_np):
             student_embedding - encoding
         )
 
+        print("Predicted Student ID:", predicted_id)
+        print("Face Distance:", best_match_score)
+
         # Maximum allowed distance
         # Lower distance = more similar faces
-        resemblance_threshold = 0.6
+        resemblance_threshold = 0.45
 
         # If distance is within threshold,
         # mark student as detected
