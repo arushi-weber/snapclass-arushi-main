@@ -208,15 +208,65 @@ def style_base_layout():
         }
 
         /* ==============================
-           POPUP DIALOGS
+        POPUP DIALOGS
         ============================== */
 
-        div[role="dialog"] {
-            background: #FFFFFF !important;
-            border: 1px solid #E2E8F0 !important;
-            border-radius: 18px !important;
+        div[role="dialog"],
+        [data-testid="stDialog"] div[data-baseweb="modal"],
+        [data-testid="stDialog"] div[role="dialog"] {
+            background-color: #FFFFFF !important;
             color: #0F172A !important;
-            box-shadow: 0 20px 60px #0F172A25;
+            border-radius: 18px !important;
+        }
+
+        /* Dialog container */
+
+        div[role="dialog"] {
+            border: 1px solid #E2E8F0 !important;
+            box-shadow: 0 20px 60px #0F172A25 !important;
+        }
+
+        /* Dialog inner containers */
+
+        div[role="dialog"] > div,
+        div[role="dialog"] [data-testid="stVerticalBlock"] {
+            background-color: #FFFFFF !important;
+        }
+
+        /* Dialog headings and text */
+
+        div[role="dialog"] h1,
+        div[role="dialog"] h2,
+        div[role="dialog"] h3,
+        div[role="dialog"] p,
+        div[role="dialog"] label {
+            color: #0F172A !important;
+        }
+
+        /* Close button */
+
+        div[role="dialog"] button[aria-label="Close"] {
+            background: transparent !important;
+            color: #64748B !important;
+        }
+
+        /* Information message */
+
+        div[role="dialog"] [data-testid="stAlert"]
+        div[data-baseweb="notification"] {
+            background-color: #EFF6FF !important;
+            border-radius: 10px !important;
+            color: #1D4ED8 !important;
+        }
+
+        /* Dialog button text */
+
+        div[role="dialog"] button[kind="primary"] p {
+            color: #FFFFFF !important;
+        }
+
+        div[role="dialog"] button[kind="secondary"] p {
+            color: #4F46E5 !important;
         }
 
         /* ==============================
