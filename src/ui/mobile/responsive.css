@@ -1,0 +1,280 @@
+/* SnapClass mobile v2. Desktop rules are deliberately untouched. */
+@media screen and (max-width: 767px) {
+  html body :is([data-testid="stMainBlockContainer"], .block-container) {
+    width: 100% !important; max-width: 100% !important;
+    padding: 3.25rem 12px 20px !important; box-sizing: border-box !important;
+  }
+  html body [data-testid="stMain"] { min-width: 0 !important; }
+  /* Stack actual Streamlit columns, independent of card HTML or widget keys. */
+  html body [data-testid="stHorizontalBlock"] {
+    display: flex !important; flex-direction: column !important;
+    flex-wrap: nowrap !important; align-items: stretch !important;
+    width: 100% !important; gap: 12px !important;
+  }
+  html body [data-testid="stHorizontalBlock"] > :is([data-testid="stColumn"], [data-testid="column"]) {
+    flex: 0 0 auto !important; width: 100% !important;
+    max-width: 100% !important; min-width: 0 !important;
+  }
+  html body [data-testid="stVerticalBlock"] { min-width: 0 !important; gap: 0.75rem !important; }
+  html body [data-testid="stSpace"] { max-height: 8px !important; }
+  html body h1 { font-size: 28px !important; line-height: 1.2 !important; }
+  html body h2 { font-size: 23px !important; line-height: 1.3 !important; }
+  html body h3 { font-size: 19px !important; }
+  html body img { max-width: 100% !important; }
+  html body img[alt="SnapClass Logo"] { width: 155px !important; height: auto !important; }
+  html body div:has(> img[alt="SnapClass Logo"]) { padding: 4px 0 10px !important; gap: 10px !important; }
+  html body div:has(> a[href="#home"]) { gap: 8px 14px !important; font-size: 14px !important; }
+  html body :is(.stButton,.stDownloadButton,.stFormSubmitButton) button {
+    width: 100% !important; min-height: 44px !important; max-width: 100% !important;
+    padding: 10px 12px !important; white-space: normal !important;
+    overflow-wrap: normal !important; box-sizing: border-box !important;
+  }
+  html body button :is(kbd,[data-testid="stKeyboardShortcut"],[data-testid="stButtonShortcut"],[data-testid="stKeyboardShortcutLabel"]) { display: none !important; }
+  html body :is(.stTextInput input,.stNumberInput input,.stTextArea textarea) { font-size: 16px !important; }
+  html body :is(.stTextInput,.stNumberInput,.stTextArea,.stSelectbox,[data-testid="stCameraInput"],[data-testid="stAudioInput"],[data-testid="stFileUploader"],[data-testid="stDataFrame"]) { width: 100% !important; max-width: 100% !important; min-width: 0 !important; }
+  html body [data-testid="stCameraInput"] :is(video,img,canvas) { max-width: 100% !important; height: auto !important; }
+  html body [data-testid="stFileUploaderDropzone"] { flex-wrap: wrap !important; padding: 12px !important; }
+  html body [data-testid="stAudioInput"] audio { width: 100% !important; }
+  html body .hero { padding: 22px 16px !important; margin: 10px 0 20px !important; border-radius: 18px !important; }
+  html body .hero-title { font-size: clamp(27px, 7vw, 42px) !important; letter-spacing: -1px !important; }
+  html body .hero-tag { font-size: 10px !important; white-space: normal !important; }
+  html body .hero-description { font-size: 15px !important; line-height: 1.6 !important; }
+  html body .hero > div:has(> a) { flex-direction: column !important; gap: 10px !important; }
+  html body .hero a, html body .cta-button { display: block !important; width: 100% !important; box-sizing: border-box !important; text-align: center !important; }
+  html body :is(.section-heading) { font-size: 25px !important; margin-top: 28px !important; }
+  html body :is(.section-description,.portal-description,.feature-description) { font-size: 15px !important; min-height: 0 !important; }
+  html body :is(.st-key-student_portal_card,.st-key-teacher_portal_card,.feature-card,.step-card,.about-section,.cta-section) { padding: 16px !important; min-height: 0 !important; height: auto !important; box-sizing: border-box !important; }
+  html body .portal-image { height: 130px !important; }
+  html body .portal-image img { width: 130px !important; height: 125px !important; object-fit: contain !important; }
+  html body .feature-card:hover { transform: none !important; }
+  html body div[style*="padding:30px"]:has(> div[style*="minmax(130px,1fr)"]) { padding: 14px !important; }
+  html body div[style*="minmax(130px,1fr)"], html body div[style*="minmax(110px,1fr)"] { grid-template-columns: repeat(2,minmax(0,1fr)) !important; gap: 8px !important; }
+  html body :is(div[style*="minmax(130px,1fr)"],div[style*="minmax(110px,1fr)"]) > div { min-width: 0 !important; padding: 10px !important; overflow-wrap: anywhere; }
+  html body div[style*="border-top:5px solid #4F46E5"] { width: 100% !important; box-sizing: border-box !important; padding: 16px !important; border-radius: 15px !important; }
+  html body div[style*="border-top:5px solid #4F46E5"] div[style*="font-size:23px"] { font-size: 19px !important; overflow-wrap: anywhere; }
+  html body div[style*="linear-gradient(110deg"] { padding: 16px !important; }
+  html body div[style*="min-height:120px"] { min-height: 0 !important; padding: 12px !important; }
+  html body [data-baseweb="tab-list"] { overflow-x: auto !important; }
+  html body [data-baseweb="tab"] { flex-shrink: 0 !important; }
+  html body div[role="dialog"] { width: calc(100vw - 24px) !important; max-width: 560px !important; min-width: 0 !important; max-height: calc(100vh - 32px) !important; max-height: calc(100dvh - 32px) !important; overflow-y: auto !important; box-sizing: border-box !important; }
+  html body :is([data-testid="stTable"],pre) { max-width: 100% !important; overflow-x: auto !important; }
+  html body div[style*="minmax(160px,1fr)"] { grid-template-columns: repeat(2,minmax(0,1fr)) !important; gap: 12px !important; }
+  html body div[style*="minmax(160px,1fr)"] > div:first-child { grid-column: 1 / -1 !important; }
+}
+@media screen and (max-width: 360px) {
+  html body :is([data-testid="stMainBlockContainer"],.block-container) { padding-left: 10px !important; padding-right: 10px !important; }
+  html body .hero { padding: 18px 12px !important; }
+}
+
+
+/* =========================================
+   COMPACT MOBILE FOOTER
+========================================= */
+
+@media screen and (max-width: 767px) {
+
+    /* Main footer container */
+
+    html body div[style*="background:#0F172A"]:has(a[href="#faq"]) {
+        width: 100% !important;
+        padding: 24px 16px 18px !important;
+        margin-top: 24px !important;
+        border-radius: 16px !important;
+        box-sizing: border-box !important;
+    }
+
+    /* Footer grid - three navigation columns */
+
+    html body div[style*="background:#0F172A"]
+    div[style*="minmax(160px,1fr)"] {
+        display: grid !important;
+        grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+        gap: 20px 8px !important;
+    }
+
+    /* SnapClass branding occupies full width */
+
+    html body div[style*="minmax(160px,1fr)"] > div:first-child {
+        grid-column: 1 / -1 !important;
+    }
+
+    /* Brand name */
+
+    html body div[style*="background:#0F172A"]
+    div[style*="font-size:28px"] {
+        font-size: 26px !important;
+        margin-bottom: 8px !important;
+    }
+
+    /* Footer description */
+
+    html body div[style*="minmax(160px,1fr)"]
+    > div:first-child p {
+        font-size: 14px !important;
+        line-height: 1.6 !important;
+        margin-bottom: 0 !important;
+    }
+
+    /* Explore, Platform and About headings */
+
+    html body div[style*="minmax(160px,1fr)"]
+    div[style*="font-size:17px"] {
+        font-size: 14px !important;
+        font-weight: 600 !important;
+        margin-bottom: 12px !important;
+    }
+
+    /* Navigation columns */
+
+    html body div[style*="minmax(160px,1fr)"] > div {
+        min-width: 0 !important;
+    }
+
+    /* Navigation links */
+
+    html body div[style*="minmax(160px,1fr)"] a {
+        display: inline-flex !important;
+        align-items: center !important;
+        min-height: 44px !important;
+        font-size: 13px !important;
+        line-height: 1.4 !important;
+        overflow-wrap: normal !important;
+        text-decoration: none !important;
+    }
+
+    html body div[style*="minmax(160px,1fr)"] p {
+        margin: 0 !important;
+    }
+
+    /* Copyright section */
+
+    html body div[style*="background:#0F172A"]
+    div[style*="border-top:1px solid #334155"] {
+        margin-top: 18px !important;
+        padding-top: 16px !important;
+        font-size: 11px !important;
+        line-height: 1.6 !important;
+        text-align: center !important;
+    }
+}
+
+/* Smaller mobile screens */
+
+@media screen and (max-width: 360px) {
+
+    html body div[style*="background:#0F172A"]
+    div[style*="minmax(160px,1fr)"] {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 14px !important;
+    }
+}
+
+
+
+/* =========================================
+   MOBILE INTERACTIVE FEATURE SHOWCASE
+========================================= */
+
+@media screen and (max-width: 767px) {
+
+    /* 1. Feature selection radio buttons */
+
+    html body .st-key-homepage_feature
+    [role="radiogroup"] {
+        gap: 6px !important;
+    }
+
+    html body .st-key-homepage_feature label {
+        min-height: 44px !important;
+        display: flex !important;
+        align-items: center !important;
+        padding: 6px 8px !important;
+        box-sizing: border-box !important;
+    }
+
+    html body .st-key-homepage_feature label p {
+        font-size: 14px !important;
+        line-height: 1.5 !important;
+    }
+
+    /* 2. Feature description */
+
+    html body [data-testid="stHorizontalBlock"]:has(
+        .st-key-homepage_feature
+    ) div[style*="margin-top:20px"] {
+        margin-top: 10px !important;
+        font-size: 15px !important;
+        line-height: 1.7 !important;
+    }
+
+    /* 3. Center the student illustration */
+
+    html body [data-testid="stHorizontalBlock"]:has(
+        .st-key-homepage_feature
+    ) [data-testid="stImage"] {
+        display: flex !important;
+        justify-content: center !important;
+        width: 100% !important;
+        margin: 8px auto !important;
+    }
+
+    html body [data-testid="stHorizontalBlock"]:has(
+        .st-key-homepage_feature
+    ) [data-testid="stImage"] img {
+        display: block !important;
+        width: 190px !important;
+        max-width: 100% !important;
+        height: auto !important;
+        margin: 0 auto !important;
+        object-fit: contain !important;
+    }
+
+    /* 4. Recognition success message */
+
+    html body [data-testid="stHorizontalBlock"]:has(
+        .st-key-homepage_feature
+    ) [data-testid="stAlert"] {
+        width: 100% !important;
+        border-radius: 10px !important;
+    }
+
+    /* 5. Center the preview caption */
+
+    html body [data-testid="stHorizontalBlock"]:has(
+        .st-key-homepage_feature
+    ) [data-testid="stCaptionContainer"] {
+        width: 100% !important;
+        text-align: center !important;
+    }
+
+    html body [data-testid="stHorizontalBlock"]:has(
+        .st-key-homepage_feature
+    ) [data-testid="stCaptionContainer"] p {
+        text-align: center !important;
+        font-size: 12px !important;
+    }
+
+    /* 6. Reduce spacing before feature cards */
+
+    html body .section-heading {
+        margin-top: 24px !important;
+        margin-bottom: 10px !important;
+        line-height: 1.3 !important;
+    }
+
+    html body .section-description {
+        margin-bottom: 16px !important;
+        line-height: 1.6 !important;
+    }
+
+    /* 7. Feature flashcards */
+
+    html body .feature-card {
+        width: 100% !important;
+        padding: 18px !important;
+        margin-top: 0 !important;
+        min-height: 0 !important;
+        border-radius: 16px !important;
+        box-sizing: border-box !important;
+    }
+}

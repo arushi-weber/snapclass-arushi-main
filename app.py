@@ -1,6 +1,9 @@
 
 import streamlit as st
 
+# NEW: Connect mobile UI
+from src.ui.mobile import apply_mobile_ui
+
 from src.screens.home_screen import home_screen
 from src.screens.teacher_screen import teacher_screen
 from src.screens.student_screen import student_screen
@@ -12,6 +15,9 @@ def main():
         page_icon="assets/logo.png",
         layout="wide"
     )
+
+    # NEW: Apply mobile responsive UI
+    apply_mobile_ui()
 
     if 'login_type' not in st.session_state:
         st.session_state['login_type'] = None
